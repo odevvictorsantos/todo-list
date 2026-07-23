@@ -36,6 +36,7 @@ This project was created to practice DOM manipulation, event handling, and dynam
 
 ## 📸 Preview
 
+![To-Do List Preview](assets/preview.png)
 
 ## 🎯 What I Practiced
 
