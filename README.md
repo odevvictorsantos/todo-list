@@ -24,15 +24,15 @@ This project was created to practice DOM manipulation, event handling, and dynam
 
 ## 📂 Project Structure
 .
-├── assets/
-|   ├── preview.png
-│   ├── check.png
-│   ├── unchecked.png
-│   └── todolist.png
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── assets/ <br>
+|   ├── preview.png<br>
+│   ├── check.png<br>
+│   ├── unchecked.png<br>
+│   └── todolist.png<br>
+├── index.html<br>
+├── style.css<br>
+├── script.js<br>
+└── README.md<br>
 
 ## 📸 Preview
 
